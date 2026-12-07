@@ -5,9 +5,9 @@ go 1.27
 toolchain go1.27.4
 
 require (
-	github.com/tidwall/gjson v1.20.7
+	github.com/tidwall/gjson v1.21.2
 	github.com/tidwall/pretty v1.3.1
-	github.com/tidwall/sjson v1.2.11
+	github.com/tidwall/sjson v1.2.12
 )
 
-require github.com/tidwall/match v1.1.1 // indirect
+require github.com/tidwall/match v1.2.0 // indirect
