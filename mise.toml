@@ -4,8 +4,8 @@ idiomatic_version_file_enable_tools = ["go"]
 
 [tools]
 golangci-lint = "2.15.0"
-goreleaser = "2.20.4"
-jactionlint = "2.7.0"
+goreleaser = "2.20.5"
+jactionlint = "2.7.1"
 # jactionlint が run の中身を検査するのに使う
 shellcheck = "0.12.0"
 
